@@ -1,0 +1,73 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "习惯"
+      }
+    },
+    {
+      "path": "pages/addHabit/index",
+      "style": {
+        "navigationBarTitleText": "添加习惯"
+      }
+    },
+    {
+      "path": "pages/word/index",
+      "style": {
+        "navigationBarTitleText": "单词"
+      }
+    },
+    {
+      "path": "pages/my/index",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/word/bookList/index",
+      "style": {
+        "navigationBarTitleText": "单词本列表"
+      }
+    },
+    {
+      "path": "pages/word/addBook/index",
+      "style": {
+        "navigationBarTitleText": "添加单词本"
+      }
+    },
+    {
+      "path": "pages/word/bookDetail/index",
+      "style": {
+        "navigationBarTitleText": "单词本详情"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#7A7E83",
+    "selectedColor": "#3cc51f",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "习惯"
+      },
+      {
+        "pagePath": "pages/word/index",
+        "text": "单词"
+      },
+      {
+        "pagePath": "pages/my/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "uniIdRouter": {}
+}

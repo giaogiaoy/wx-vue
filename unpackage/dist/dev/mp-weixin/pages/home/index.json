@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "习惯",
+  "usingComponents": {
+    "datepicker": "./components/datepicker/index",
+    "habit-list": "./components/habitList/index"
+  }
+}

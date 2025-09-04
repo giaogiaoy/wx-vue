@@ -1,0 +1,33 @@
+{
+  "books": [
+    {
+      "id": "book_001",
+      "name": "基础词汇",
+      "description": "日常基础英语单词",
+      "createTime": "2024-01-01",
+      "words": [
+        {
+          "id": "word_001",
+          "word": "hello",
+          "pronunciation": "həˈloʊ",
+          "meaning": "你好，问候",
+          "difficulty": "easy"
+        },
+        {
+          "id": "word_002",
+          "word": "world",
+          "pronunciation": "wɜːrld",
+          "meaning": "世界",
+          "difficulty": "easy"
+        },
+        {
+          "id": "word_003",
+          "word": "learn",
+          "pronunciation": "lɜːrn",
+          "meaning": "学习",
+          "difficulty": "easy"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+<view class="datepicker data-v-01a16456"><view class="date-list data-v-01a16456"><view wx:for="{{a}}" wx:for-item="date" wx:key="c" class="{{['date-item', 'data-v-01a16456', date.d && 'active']}}" bindtap="{{date.e}}"><view class="date-day data-v-01a16456">{{date.a}}</view><view class="date-text data-v-01a16456">{{date.b}}</view></view></view></view>

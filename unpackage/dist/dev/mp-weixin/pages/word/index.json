@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "单词",
+  "usingComponents": {
+    "schedule": "./components/schedule/index"
+  }
+}

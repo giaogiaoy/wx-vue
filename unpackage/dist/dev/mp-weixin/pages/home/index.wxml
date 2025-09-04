@@ -1,0 +1,1 @@
+<view class="home-container data-v-4978fed5"><datepicker class="data-v-4978fed5" binddateChange="{{a}}" u-i="4978fed5-0" bind:__l="__l"/><habit-list class="r data-v-4978fed5" u-r="habitListRef" u-i="4978fed5-1" bind:__l="__l"/></view>
