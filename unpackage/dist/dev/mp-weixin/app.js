@@ -9,6 +9,7 @@ if (!Math) {
   "./pages/word/bookList/index.js";
   "./pages/word/addBook/index.js";
   "./pages/word/bookDetail/index.js";
+  "./pages/word/addWord/index.js";
 }
 const pages = [
   {

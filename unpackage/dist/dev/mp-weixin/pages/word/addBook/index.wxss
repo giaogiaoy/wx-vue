@@ -29,7 +29,7 @@
 }
 .header.data-v-f53d230e {
   background: #fff;
-  padding: 20rpx 30rpx;
+  padding: 30rpx 20rpx;
   text-align: center;
   border-bottom: 1rpx solid #eee;
 }
@@ -38,138 +38,68 @@
   font-weight: bold;
   color: #333;
 }
-.form.data-v-f53d230e {
-  padding: 20rpx;
+.form-container.data-v-f53d230e {
+  padding: 40rpx 30rpx;
 }
 .form-item.data-v-f53d230e {
   background: #fff;
   border-radius: 16rpx;
   padding: 30rpx;
-  margin-bottom: 20rpx;
+  margin-bottom: 30rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.1);
 }
 .form-item .label.data-v-f53d230e {
   display: block;
   font-size: 28rpx;
+  font-weight: bold;
   color: #333;
   margin-bottom: 20rpx;
-  font-weight: bold;
 }
 .form-item .input.data-v-f53d230e {
   width: 100%;
-  height: 80rpx;
-  border: 1rpx solid #eee;
-  border-radius: 8rpx;
-  padding: 0 20rpx;
   font-size: 28rpx;
-  background: #fafafa;
+  color: #333;
+  background: #f8f8f8;
+  border-radius: 12rpx;
+  padding: 20rpx;
+  border: none;
+  outline: none;
 }
 .form-item .textarea.data-v-f53d230e {
   width: 100%;
   min-height: 120rpx;
-  border: 1rpx solid #eee;
-  border-radius: 8rpx;
-  padding: 20rpx;
   font-size: 28rpx;
-  background: #fafafa;
-}
-.words-section.data-v-f53d230e {
-  background: #fff;
-  border-radius: 16rpx;
-  padding: 30rpx;
-}
-.words-section .section-header.data-v-f53d230e {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 30rpx;
-}
-.words-section .section-header .section-title.data-v-f53d230e {
-  font-size: 28rpx;
-  font-weight: bold;
   color: #333;
-}
-.words-section .section-header .add-word-btn.data-v-f53d230e {
-  width: 50rpx;
-  height: 50rpx;
-  background: #007aff;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.words-section .section-header .add-word-btn .add-icon.data-v-f53d230e {
-  color: #fff;
-  font-size: 24rpx;
-  font-weight: bold;
-}
-.word-list .word-item.data-v-f53d230e {
-  border: 1rpx solid #eee;
+  background: #f8f8f8;
   border-radius: 12rpx;
   padding: 20rpx;
-  margin-bottom: 20rpx;
-}
-.word-list .word-item .word-content.data-v-f53d230e {
-  margin-bottom: 20rpx;
-}
-.word-list .word-item .word-content .word-input.data-v-f53d230e,
-.word-list .word-item .word-content .pronunciation-input.data-v-f53d230e,
-.word-list .word-item .word-content .meaning-input.data-v-f53d230e,
-.word-list .word-item .word-content .example-input.data-v-f53d230e {
-  width: 100%;
-  height: 60rpx;
-  border: 1rpx solid #eee;
-  border-radius: 6rpx;
-  padding: 0 15rpx;
-  font-size: 24rpx;
-  margin-bottom: 15rpx;
-  background: #fafafa;
-}
-.word-list .word-item .word-actions.data-v-f53d230e {
-  display: flex;
-  gap: 15rpx;
-}
-.word-list .word-item .word-actions .action-btn.data-v-f53d230e {
-  padding: 8rpx 16rpx;
-  border-radius: 16rpx;
-  font-size: 22rpx;
-  background: #f0f0f0;
-  color: #333;
-}
-.word-list .word-item .word-actions .action-btn.delete.data-v-f53d230e {
-  background: #ff4757;
-  color: #fff;
-}
-.empty-words.data-v-f53d230e {
-  text-align: center;
-  padding: 60rpx 0;
-}
-.empty-words .empty-text.data-v-f53d230e {
-  display: block;
-  font-size: 28rpx;
-  color: #999;
-  margin-bottom: 15rpx;
-}
-.empty-words .empty-desc.data-v-f53d230e {
-  font-size: 22rpx;
-  color: #ccc;
-}
-.actions.data-v-f53d230e {
-  padding: 30rpx;
-  display: flex;
-  gap: 20rpx;
-}
-.actions .btn.data-v-f53d230e {
-  flex: 1;
-  height: 80rpx;
-  border-radius: 40rpx;
   border: none;
-  font-size: 28rpx;
+  outline: none;
+  resize: none;
 }
-.actions .btn.btn-cancel.data-v-f53d230e {
+.button-group.data-v-f53d230e {
+  display: flex;
+  gap: 30rpx;
+  margin-top: 60rpx;
+}
+.btn.data-v-f53d230e {
+  flex: 1;
+  height: 88rpx;
+  border-radius: 44rpx;
+  font-size: 32rpx;
+  font-weight: bold;
+  border: none;
+  outline: none;
+}
+.btn.cancel-btn.data-v-f53d230e {
   background: #f0f0f0;
-  color: #333;
+  color: #666;
 }
-.actions .btn.btn-save.data-v-f53d230e {
+.btn.save-btn.data-v-f53d230e {
   background: #007aff;
   color: #fff;
+}
+.btn.save-btn.data-v-f53d230e:disabled {
+  background: #ccc;
+  color: #999;
 }

@@ -6,7 +6,8 @@
     "pages/my/index",
     "pages/word/bookList/index",
     "pages/word/addBook/index",
-    "pages/word/bookDetail/index"
+    "pages/word/bookDetail/index",
+    "pages/word/addWord/index"
   ],
   "window": {
     "navigationBarTextStyle": "black",

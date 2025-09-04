@@ -17,11 +17,11 @@
           :key="book.id"
           @click="goToBookDetail(book)"
         >
-                      <view class="book-info">
-              <text class="book-name">{{ book.name }}</text>
-              <text class="book-desc">{{ book.description }}</text>
-              <text class="book-stats">{{ book.words.length }} 个单词</text>
-            </view>
+          <view class="book-info">
+            <text class="book-name">{{ book.name }}</text>
+            <text class="book-desc">{{ book.description }}</text>
+            <text class="book-stats">{{ book.words.length }} 个单词</text>
+          </view>
           <view class="book-actions">
             <text class="action-btn" @click.stop="editBook(book)">编辑</text>
             <text class="action-btn delete" @click.stop="deleteBook(book.id)">删除</text>
